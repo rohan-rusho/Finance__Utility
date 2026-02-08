@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_savings"
+        android:icon="@drawable/ic_savings"
+        android:title="Savings" />
+    <item
+        android:id="@+id/nav_profit"
+        android:icon="@drawable/ic_profit"
+        android:title="Profit" />
+    <item
+        android:id="@+id/nav_simple_interest"
+        android:icon="@drawable/ic_simple_interest"
+        android:title="Simple Interest" />
+    <item
+        android:id="@+id/nav_compound_interest"
+        android:icon="@drawable/ic_compound_interest"
+        android:title="Compound Interest" />
+    <item
+        android:id="@+id/nav_budget_splitter"
+        android:icon="@drawable/ic_budget_splitter"
+        android:title="Budget Splitter" />
+    <item
+        android:id="@+id/nav_currency_counter"
+        android:icon="@drawable/ic_currency_counter"
+        android:title="Currency Counter" />
+</menu>
